@@ -1,17 +1,13 @@
-# team_4e
+# Team 4E
 
-A new Flutter project.
+This a group coursework repository for Software Engineering Theory and Practice (2026/27)
 
-## Getting Started
+The purpose of this project is to build a team fromation manager for group courseworks built.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The contributors to this project are:
+    Janique Ahir
+    Hauwa Abubakar
+    Maria Arnices
+    Favour Agbo
+    Ibrahim Bayoumy 
+    Neerav Durve
