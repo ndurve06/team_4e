@@ -5,9 +5,9 @@ This a group coursework repository for Software Engineering Theory and Practice 
 The purpose of this project is to build a team fromation manager for group courseworks built.
 
 The contributors to this project are:
-    Janique Ahir
-    Hauwa Abubakar
-    Maria Arnices
-    Favour Agbo
-    Ibrahim Bayoumy 
-    Neerav Durve
+    - Janique Ahir
+    - Hauwa Abubakar
+    - Maria Arnices
+    - Favour Agbo
+    - Ibrahim Bayoumy 
+    - Neerav Durve
